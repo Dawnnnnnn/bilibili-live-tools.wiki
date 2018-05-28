@@ -3,11 +3,11 @@
 1.使用说明:
 ------
     第一种:
-         自行按照百度配置python运行环境（要把那个PATH的勾上!）,并安装所需第三方库(pip install -r requirements.txt),最后执行python run.py
+         自行按照百度配置python运行环境（要把那个PATH的勾上!）,并安装所需第三方库(pip install -r requirements.txt),最后执行python run.py(或者python main.py)
     第二种:
          下载release中的exe版本,双击运行
     第三种:
-         推荐使用ios pythonsta 工具（http://omz-software.com/pythonista/）
+         推荐使用ios pythonista 工具（http://omz-software.com/pythonista/）
          （yjqiang没收广告费）
          备注：由于yjqiang开发者使用ios pythonista，所以优先适配ios，但是其他平台的适配也会加入 
 2.配置文件说明:
@@ -21,7 +21,6 @@
         [doublegain_coin2silver]为硬币兑换银瓜子功能，1=900/1000
         [print_control]为弹幕打印控制，若想打印出监听房间弹幕，将False改为True即可
     bilibili.conf:
-        [normal]中可配置项为roomid，此为弹幕服务器监听的房间，默认使用官方的3号音乐台
         其余参数请自行研究，附上一个大佬博客(https://www.hiczp.com/post-145.html)
         [account]中可配置项为username和password，如果第一次登录时输错密码了，可以在此处修改
 3.更新说明:
@@ -30,7 +29,7 @@
 3.21:
         
     实物抽奖为实验性功能，只过滤了“测试”关键字，功能默认开启，风险在pull requests中有说明,
-    如不想打开本功能，请用记事本编辑OnlineHeart.py文件的最后几行，将“self.draw_lottery()“这行删掉即可
+    如不想打开本功能，请用Notepad++编辑OnlineHeart.py文件的最后几行，将“self.draw_lottery()“这行删掉即可
 
 3.22:
         
@@ -178,3 +177,8 @@
     加入复用cookie功能,搭配main.py文件可实现定时重启,避免出现一些莫名其妙的bug
     总督修复
     实物抽奖修复
+
+5.29:
+
+    支持四个分区的摩天大楼抽奖,默认监听房间为23058(3号直播间)和三个随机直播间
+    
