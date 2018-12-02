@@ -53,7 +53,7 @@
         [auto-gift]的作用是 自动赠送满当前佩戴勋章亲密度，默认不送b坷垃和喵娘
         [doublegain_coin2silver]为硬币兑换银瓜子功能，1=900/1000
     bilibili.conf:
-        其余参数请自行研究，附上一个大佬博客(https://www.hiczp.com/post-145.html)
+        其余参数请自行研究，附上一个大佬博客(https://www.hiczp.com/2017/10/23/网络/模拟Bilibili-Android客户端登录/)
         [account]中可配置项为username和password，如果第一次登录时输错密码了，可以在此处修改
 5.用户隐私信息说明:
 ------
