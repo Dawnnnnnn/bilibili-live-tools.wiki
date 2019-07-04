@@ -42,8 +42,7 @@
          下载release中的exe版本,双击运行,release的更新完全是随缘的
     第四种:
          推荐使用ios pythonista 工具（http://omz-software.com/pythonista/）
-         （yjqiang没收广告费）
-         备注：由于yjqiang开发者使用ios pythonista，所以优先适配ios，但是其他平台的适配也会加入 
+
 4.配置文件说明:
 ------
     用户可修改的文件为user.conf和bilibili.conf
