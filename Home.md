@@ -22,8 +22,8 @@
 
 2.环境说明:
 ------
-    python3.6
-    源代码兼容windows/linux全平台,只要有能装上python3.6的主板,就可以运行,包括树莓派,闲置的Android手机等,具体看以前的issue
+    python3.6+
+    源代码兼容windows/linux全平台,只要有能装上python3.6+的主板,就可以运行,包括树莓派,闲置的Android手机等,具体看以前的issue
     exe版目前只支持 64位 Windows系统且可能不支持Windows xp,如想定制,可以自己用pyinstaller -F 打包一个
 
 3.使用方法说明:
@@ -57,15 +57,15 @@
         [account]中可配置项为username和password，如果第一次登录时输错密码了，可以在此处修改
 5.用户隐私信息说明:
 ------
-    本软件不会窃取用户的任何用户名 密码 cookie等信息,exe版也不会。
+    本开源软件不会窃取用户的任何用户名 密码 cookie等信息,exe版也不会。
     在上个版本中,为了统计用户量,所有使用舰长亲密度领取功能的用户会向我的监控服务器发送一条带有自己账号uid的数据,这条数据仅用于统计用户数量
     (统计完了竟然发现有7w+用户....吓我一跳,虽然其中大部分都是小号...)
 
 6.其它项目说明:
 ------
     另一个作者的项目分支: 
-        https://github.com/yjqiang/bilibili-live-tools
-        这个分支更新频繁,并集中了很多个工具,包括弹幕姬,扭蛋等功能。
+        https://github.com/yjqiang/bili2.0
+        这个分支更新频繁,并集中了很多个工具,包括弹幕姬、扭蛋、多用户等功能。
 
     本项目从无到有离不开以下几个开源项目的启发和帮助,特此感谢:
         https://github.com/lyyyuna/bilibili_danmu
