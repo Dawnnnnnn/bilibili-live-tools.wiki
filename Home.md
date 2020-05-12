@@ -34,7 +34,7 @@
     第二种:
         Docker快速启动
 
-        docker run -itd --rm -e USER_NAME=你的B站账号 -e USER_PASSWORD=你的B站密码 zsnmwy/bilibili-live-tools
+        docker run -itd --rm -e USER_NAME=你的B站账号 -e USER_PASSWORD=你的B站密码 dawnspace/bilibili-live-tools
 
         -it  # 不后台
         -itd # 后台
